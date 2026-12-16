@@ -1,0 +1,56 @@
+{
+  "name": "dsh-model-price",
+  "version": "0.1.11",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/Haoming0311/dsh-model-price#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Haoming0311/dsh-model-price.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md"
+  ],
+  "description": "Peak / off-peak price clock for DeepSeek Harness: tells the model when the DeepSeek API is in peak (2x) or off-peak (half-price) hours, and shows a small price-period badge in the composer with a countdown.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "pricing",
+    "usage",
+    "billing",
+    "system-prompt",
+    "ui"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "bugs": {
+    "url": "https://github.com/Haoming0311/dsh-model-price/issues"
+  },
+  "engines": {
+    "dsh": ">=0.1.0-0"
+  }
+}

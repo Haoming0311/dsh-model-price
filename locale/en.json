@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Peak / Off-Peak Price Clock + Composer Badge",
+    "description": "Tells the model whether the DeepSeek API is currently in peak (2x) or off-peak (half-price) hours so non-urgent work can be scheduled cheaply, and shows a peak/off-peak badge with a countdown beside the composer."
+  }
+}

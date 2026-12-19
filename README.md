@@ -4,7 +4,7 @@
 [![npm downloads](https://img.shields.io/npm/dm/dsh-model-price)](https://www.npmjs.com/package/dsh-model-price)
 [![license](https://img.shields.io/npm/l/dsh-model-price)](https://github.com/Haoming0311/dsh-model-price/blob/main/LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/Haoming0311/dsh-model-price)](https://github.com/Haoming0311/dsh-model-price)
-[![dsh plugin](https://img.shields.io/badge/dsh-plugin-4B32C3)](https://awesome-dsh-plugin.com/p/Haoming0311/dsh-model-price/)
+[![dsh plugin](https://img.shields.io/badge/dsh-plugin-4B32C3)](https://github.com/topics/dsh-plugin)
 
 > 0.1.11 起，原 `dsh-price-badge` 已合并进本包：**一处安装，模型和你看的是同一根峰谷时钟**。
 > English version: [README.en.md](README.en.md)（also at the end of this file）。
@@ -65,6 +65,10 @@ dsh plugin --profile web add dsh-model-price
 - 模型侧提示是「被动告知」：它帮助模型自主错峰，不强制阻止在高峰时段执行任务——是否错峰仍由模型根据你的任务紧急程度判断。
 - 徽标通过读取输入框模型按钮的 DOM 判断路由，宿主若改动 `data-model-id` 等属性会退回「始终显示」；这是已知限制。
 - 提示随系统提示在会话每一步组装，安装/重启后对新会话生效。
+
+## 反馈与 Star
+
+节假日或调价规则有误，或徽标在某个模型路由下没显示，欢迎到 [Issues](https://github.com/Haoming0311/dsh-model-price/issues) 附上日期和路由反馈；如果它帮你少查了几次定价页，点个 [⭐ Star](https://github.com/Haoming0311/dsh-model-price) 让更多人看到它。
 
 ## License
 

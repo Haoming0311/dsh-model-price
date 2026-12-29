@@ -1,5 +1,11 @@
 # 更新记录
 
+
+## 0.1.12 (2026-12-29)
+
+- 补齐插件目录展示资产：`assets/icon.png`、`screenshots.json`、`screenshots/01-dsh-model-price.png`，并提供版本名与稳定名发布 tarball 供 dsh-market 更新检查。
+- README 增补目录权限扫描说明。
+
 ## 0.1.11 (2026-12-17)
 
 - 合并原 `dsh-price-badge` 的输入框价格徽标到本包：`client.js` 注册到 `conversation.input.right`，并随包发布；旧包在 npm 标记 deprecated。

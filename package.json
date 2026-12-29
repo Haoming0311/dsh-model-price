@@ -1,6 +1,6 @@
 {
   "name": "dsh-model-price",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "type": "module",
   "license": "MIT",
   "homepage": "https://github.com/Haoming0311/dsh-model-price#readme",
@@ -22,7 +22,10 @@
     "icon.svg",
     "README.md",
     "README.en.md",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "assets/icon.png",
+    "screenshots.json",
+    "screenshots/01-dsh-model-price.png"
   ],
   "description": "Peak / off-peak price clock for DeepSeek Harness: tells the model when the DeepSeek API is in peak (2x) or off-peak (half-price) hours, and shows a small price-period badge in the composer with a countdown.",
   "keywords": [

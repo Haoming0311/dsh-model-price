@@ -13,6 +13,15 @@
 
 一边是你：输入框底部工具行里一个小圆点 + 两个小字，绿色「低谷」= 半价，琥珀色「高峰」= 全价，悬停出倒计时和切换时刻。**模型负责错峰，你负责一眼看明白。**
 
+## Catalog permission scan explained
+
+Catalog static scan: "No filesystem, shell, network, or credential patterns detected". It only computes DeepSeek peak/off-peak pricing in Beijing time and renders a countdown badge; no file I/O, no network requests, no telemetry.
+
+## 目录权限扫描说明
+
+目录静态扫描结果为「未发现文件、命令、网络或凭据模式」：仅按北京时间计算峰谷价并在输入区显示倒计时徽标，无文件读写、无网络请求、无遥测。
+
+
 ## 你可能正卡在这几件事上
 
 - 半夜想跑个长任务，先得打开定价页确认现在是不是半价——还要把 UTC 窗口换算成北京时间、再查今天是不是节假日，算完已经不想做了。
